@@ -1,0 +1,6 @@
+Nombre: Plaza Grande
+Categoria: Plaza historica
+Descripcion: Plaza principal del Centro Historico de Quito, rodeada por el Palacio de Carondelet, la Catedral Metropolitana y el Palacio Arzobispal.
+Direccion: Centro Historico, Garcia Moreno y Chile
+Latitud: -0.2202
+Longitud: -78.5123

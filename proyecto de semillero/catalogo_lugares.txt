@@ -1,0 +1,72 @@
+Id: lugar-mirador-invertido
+Nombre: Mirador Invertido
+Categoria: Mirador
+Direccion: 
+Lat: -0.22
+Lon: -78.49
+Fuente: aviso_invertidas.txt
+
+Id: lugar-basilica-del-voto-nacional
+Nombre: Basilica del Voto Nacional
+Categoria: Iglesia
+Direccion: Centro Historico, Carchi y Caldas
+Lat: -0.2145
+Lon: -78.509
+Fuente: basilica_voto_nacional.txt
+
+Id: lugar-la-ronda
+Nombre: La Ronda
+Categoria: Calle tradicional
+Direccion: Calle Juan de Dios Morales
+Lat: -0.2214
+Lon: -78.5136
+Fuente: otros_lugares.csv
+
+Id: lugar-mitad-del-mundo
+Nombre: Mitad del Mundo
+Categoria: Monumento
+Direccion: San Antonio de Pichincha
+Lat: -0.0023
+Lon: -78.4558
+Fuente: otros_lugares.csv
+
+Id: lugar-el-panecillo
+Nombre: El Panecillo
+Categoria: Mirador
+Direccion: Sur del Centro Historico
+Lat: -0.229
+Lon: -78.5167
+Fuente: panecillo.txt
+
+Id: lugar-parque-itchimbia
+Nombre: Parque Itchimbia
+Categoria: Parque y mirador
+Direccion: Loma de Itchimbia
+Lat: -0.2155
+Lon: -78.4965
+Fuente: parque_itchimbia.txt
+
+Id: lugar-parque-la-carolina
+Nombre: Parque La Carolina
+Categoria: Parque urbano
+Direccion: Av. Amazonas y Naciones Unidas
+Lat: -0.1826
+Lon: -78.4845
+Fuente: parque_la_carolina.txt
+
+Id: lugar-plaza-grande
+Nombre: Plaza Grande
+Categoria: Plaza historica
+Direccion: Centro Historico, Garcia Moreno y Chile
+Lat: -0.2202
+Lon: -78.5123
+Fuente: plaza_grande.txt
+
+Id: lugar-teleferico-de-quito
+Nombre: Teleferico de Quito
+Categoria: Atraccion turistica
+Direccion: Av. Occidental y Fernando Ayarza
+Lat: -0.2063
+Lon: -78.5199
+Fuente: teleferico_de_quito.txt
+

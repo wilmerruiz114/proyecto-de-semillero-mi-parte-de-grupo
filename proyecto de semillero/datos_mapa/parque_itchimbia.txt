@@ -1,0 +1,6 @@
+Nombre: Parque Itchimbia
+Categoria: Parque y mirador
+Descripcion: Parque sobre una loma con el Palacio de Cristal, areas verdes y vista al Centro Historico.
+Direccion: Loma de Itchimbia
+Latitud: -0.2155
+Longitud: -78.4965

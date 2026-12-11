@@ -1,0 +1,6 @@
+Nombre: Teleferico de Quito
+Categoria: Atraccion turistica
+Descripcion: Teleferico que sube a las faldas del volcan Pichincha con vistas de la ciudad.
+Direccion: Av. Occidental y Fernando Ayarza
+Latitud: -0.2063
+Longitud: -78.5199

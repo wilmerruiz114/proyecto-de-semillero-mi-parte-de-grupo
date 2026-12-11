@@ -1,0 +1,6 @@
+Nombre: Parque La Carolina
+Categoria: Parque urbano
+Descripcion: Gran parque del norte de Quito con ciclovia, laguna para botes, jardin botanico y canchas deportivas.
+Direccion: Av. Amazonas y Naciones Unidas
+Latitud: -0.1826
+Longitud: -78.4845

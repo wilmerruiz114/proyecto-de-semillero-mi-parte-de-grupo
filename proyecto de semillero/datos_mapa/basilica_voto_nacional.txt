@@ -1,0 +1,6 @@
+Nombre: Basilica del Voto Nacional
+Categoria: Iglesia
+Descripcion: Iglesia neogotica de gran tamano con gargolas en forma de animales ecuatorianos y torres que se pueden subir para ver la ciudad.
+Direccion: Centro Historico, Carchi y Caldas
+Latitud: -0.2145
+Longitud: -78.5090

@@ -1,0 +1,5 @@
+Nombre: Parque en UTM
+Categoria: Parque
+Descripcion: Coordenadas en metros (UTM), no en grados.
+Latitud: 9976543
+Longitud: 780123

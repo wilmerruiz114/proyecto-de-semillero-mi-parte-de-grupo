@@ -1,0 +1,5 @@
+Nombre: El Panecillo
+Categoria: Mirador
+Descripcion: Colina con la estatua de la Virgen de Quito y una de las mejores vistas panoramicas de la ciudad.
+Direccion: Sur del Centro Historico
+Coordenadas: -0.2290, -78.5167

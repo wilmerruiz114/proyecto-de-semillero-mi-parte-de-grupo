@@ -1,0 +1,5 @@
+Nombre: Plaza Grande
+Categoria: Plaza
+Descripcion: Ficha repetida del mismo lugar.
+Latitud: -0.2202
+Longitud: -78.5123

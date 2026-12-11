@@ -1,0 +1,13 @@
+LUGAR VALIDADO
+Nombre: El Panecillo
+Categoría: Mirador
+Dirección: Sur del Centro Historico
+Latitud: -0.229
+Longitud: -78.5167
+Similitud: 1.0
+ID: lugar-el-panecillo
+Fuente: panecillo.txt
+
+RUTA SELECCIONADA
+1. Basilica del Voto Nacional — Iglesia (ID: lugar-basilica-del-voto-nacional)
+   Latitud: -0.2145   Longitud: -78.509

@@ -1,0 +1,8 @@
+1. Fichas leídas: 12. Válidas: 9. Rechazadas: 3.
+   Museo Sin Ubicacion (error_sin_coordenadas.txt): sin coordenadas
+   Parque en UTM (error_utm.txt): coordenadas fuera de rango (parecen UTM: convertir a lat/lon WGS84)
+   Plaza Grande (repetida_plaza_grande.txt): duplicado (se conserva la primera ficha)
+2. Se verificaron 9 chunks únicos con coordenadas lat/lon en la metadata.
+3. Torre Eiffel: No encontre un lugar validado con esa descripcion en la base de datos.
+4. Motor activo: Local (TF-IDF / OCR).
+5. Umbral 0.75: se reconocieron 9 de 9 nombres exactos.

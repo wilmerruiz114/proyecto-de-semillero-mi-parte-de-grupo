@@ -1,0 +1,2 @@
+orden | id | nombre | categoria | lat | lon
+1 | lugar-basilica-del-voto-nacional | Basilica del Voto Nacional | Iglesia | -0.2145 | -78.509

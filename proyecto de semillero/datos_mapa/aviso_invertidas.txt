@@ -1,0 +1,5 @@
+Nombre: Mirador Invertido
+Categoria: Mirador
+Descripcion: Latitud y longitud escritas al reves.
+Latitud: -78.4900
+Longitud: -0.2200
